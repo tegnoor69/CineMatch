@@ -1,0 +1,37 @@
+.stApp {background: radial-gradient(ellipse at 85% 0%, #32131d 0%, #101014 42%, #09090c 85%); color:#f5f5f7;}
+[data-testid="stHeader"] {background:transparent;}
+.block-container {max-width:1050px; padding-top:3rem;}
+.hero {padding:42px 36px; border:1px solid #44232d; border-radius:24px; background:linear-gradient(120deg,#211219,#111117 75%); margin-bottom:24px;}
+.brand {color:#ff5265; font-weight:800; letter-spacing:4px; font-size:13px;}
+.hero h1 {font-size:clamp(32px,5vw,62px); line-height:1.1; margin:12px 0; color:#fff;}
+.hero p {color:#bdbbc7; font-size:17px; margin:8px 0;}
+.movie-card {border:1px solid #34343e; background:linear-gradient(110deg,#1b1b23,#131318); border-radius:18px; padding:22px; margin:12px 0;}
+.movie-card h3 {margin:4px 0 8px; color:#fff; font-size:23px;}
+.movie-card p {color:#c4c2cc; margin:10px 0;}
+.rank {color:#ff6475; font-weight:800; letter-spacing:2px; font-size:12px;}
+.genre {color:#e9a4ad; font-size:13px;}
+.track {height:6px; background:#383840; border-radius:9px; overflow:hidden; margin-top:8px;}
+.fill {height:100%; background:linear-gradient(90deg,#e50936,#ff7c89); border-radius:9px;}
+.score {color:#bdbbc7; font-size:12px;}
+.stButton button {border-radius:12px; font-weight:700; min-height:48px;}
+
+/* Compact desktop layout */
+.block-container {max-width:1500px; padding:2.7rem 2rem 1rem;}
+.hero {padding:12px 20px; margin-bottom:0; border-radius:14px;}
+.brand {font-size:10px; letter-spacing:2px;}
+.hero h1 {font-size:clamp(23px,3vw,34px); line-height:1.1; margin:4px 0; padding:0;}
+.hero p {font-size:13px; margin:3px 0;}
+[data-testid="stVerticalBlock"] {gap:.45rem;}
+[data-testid="stMetricValue"] {font-size:22px;}
+[data-testid="stMetricLabel"] {font-size:12px;}
+.movie-card {padding:10px 12px; margin:0 0 6px; border-radius:12px; min-height:145px;}
+.movie-card h3 {font-size:16px; padding:0; margin:3px 0; line-height:1.2;}
+.movie-card p {font-size:12px; line-height:1.35; margin:5px 0;}
+.rank,.genre,.score {font-size:10px;}
+.track {height:4px; margin-top:4px;}
+.stButton button {min-height:36px;}
+[data-testid="stHeadingWithActionElements"] h3 {font-size:19px; padding:0;}
+@media(max-width:800px) {.block-container {padding:3rem 1rem 1rem;} .movie-card {min-height:0;}}
+
+.card-top {display:flex; justify-content:space-between; align-items:center; gap:5px;}
+.rating {color:#ffd36a; font-size:12px; font-weight:700; white-space:nowrap;}
