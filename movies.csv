@@ -1,0 +1,556 @@
+title,genres,description,industry,rating
+Inception,Science Fiction Thriller, dreams subconscious heist reality mind technology,Hollywood,8.8
+Interstellar,Science Fiction Adventure,space exploration time gravity family survival,Hollywood,8.7
+The Matrix,Science Fiction Action,virtual reality mind technology rebellion simulation,Hollywood,8.7
+Tenet,Science Fiction Thriller,time inversion espionage heist reality technology,Hollywood,7.3
+Shutter Island,Mystery Thriller,mind investigation mystery psychological reality,Hollywood,8.2
+The Prestige,Mystery Thriller,illusion obsession rivalry mystery deception,Hollywood,8.5
+Arrival,Science Fiction Drama,alien language time space communication,Hollywood,7.9
+Gravity,Science Fiction Thriller,space astronaut survival disaster,Hollywood,7.7
+The Martian,Science Fiction Adventure,space astronaut survival science rescue,Hollywood,8.0
+Avatar,Science Fiction Adventure,alien planet rebellion nature adventure,Hollywood,7.9
+Iron Man,Action Science Fiction,superhero technology armor inventor villain,Hollywood,7.9
+The Avengers,Action Science Fiction,superhero team alien invasion villain,Hollywood,8.0
+Captain America,Action Adventure,superhero soldier war villain team,Hollywood,
+Thor,Action Fantasy,superhero mythology gods adventure villain,Hollywood,
+Black Panther,Action Science Fiction,superhero technology kingdom family villain,Hollywood,
+The Dark Knight,Action Thriller,superhero crime justice villain city,Hollywood,9.0
+Batman Begins,Action Thriller,superhero crime justice origin city,Hollywood,8.2
+Joker,Crime Drama,crime city psychological society isolation,Hollywood,8.4
+The Godfather,Crime Drama,mafia family power crime loyalty,Hollywood,9.2
+Goodfellas,Crime Drama,mafia gangster organized crime loyalty betrayal power rise downfall Martin Scorsese,Hollywood,8.7
+Finding Nemo,Animation Adventure,fish ocean family rescue friendship,Hollywood,8.2
+Finding Dory,Animation Adventure,fish ocean family friendship memory,Hollywood,7.3
+Toy Story,Animation Comedy,toys friendship family adventure,Hollywood,8.3
+Up,Animation Adventure,friendship family journey adventure,Hollywood,8.3
+Inside Out,Animation Comedy,emotions mind family friendship,Hollywood,8.1
+Frozen,Animation Fantasy,sisters family magic adventure,Hollywood,7.4
+Moana,Animation Adventure,ocean magic family journey,Hollywood,7.6
+The Lion King,Animation Adventure,animals family kingdom friendship,Hollywood,8.5
+Titanic,Romance Drama,love ship disaster tragedy,Hollywood,7.9
+The Notebook,Romance Drama,love memory relationship family,Hollywood,7.8
+La La Land,Romance Musical,love music dreams ambition,Hollywood,8.0
+Pride and Prejudice,Romance Drama,love marriage family society,Hollywood,
+The Conjuring,Horror Thriller,ghost haunted house supernatural family,Hollywood,7.5
+Insidious,Horror Thriller,ghost supernatural family haunted house,Hollywood,6.8
+Annabelle,Horror Thriller,doll ghost supernatural haunted house,Hollywood,5.5
+A Quiet Place,Horror Thriller,monster survival family silence,Hollywood,7.5
+Jurassic Park,Science Fiction Adventure,dinosaur island science survival,Hollywood,8.2
+Jurassic World,Science Fiction Adventure,dinosaur island theme park survival,Hollywood,6.9
+Harry Potter and the Sorcerer's Stone,Fantasy Adventure,magic school friendship wizard,Hollywood,
+The Lord of the Rings,Fantasy Adventure,magic quest friendship kingdom,Hollywood,
+Casino,Crime Drama,mafia gangster organized crime gambling casino power loyalty betrayal rise downfall Martin Scorsese,Hollywood,8.2
+The Departed,Crime Drama Thriller,organized crime mafia gangster undercover police informant loyalty betrayal Martin Scorsese,Hollywood,8.5
+Donnie Brasco,Crime Drama,mafia gangster organized crime undercover informant loyalty betrayal,Hollywood,7.7
+A Bronx Tale,Crime Drama,mafia gangster organized crime neighborhood loyalty coming of age,Hollywood,7.8
+The Irishman,Crime Drama,mafia gangster organized crime hitman loyalty betrayal power Martin Scorsese,Hollywood,7.8
+Once Upon a Time in America,Crime Drama,gangster organized crime mafia friendship loyalty betrayal rise downfall,Hollywood,8.3
+Scarface,Crime Drama,gangster organized crime drug trafficking power ambition rise downfall,Hollywood,8.3
+The Godfather Part II,Crime Drama,mafia gangster organized crime family power loyalty betrayal,Hollywood,9.0
+Carlito's Way,Crime Drama Thriller,gangster organized crime drug trafficking loyalty redemption betrayal,Hollywood,7.9
+American Gangster,Crime Drama,gangster organized crime drug trafficking power police rise downfall,Hollywood,7.8
+Mean Streets,Crime Drama,mafia gangster organized crime neighborhood loyalty debt Martin Scorsese,Hollywood,7.2
+Eastern Promises,Crime Thriller,mafia gangster organized crime loyalty betrayal violence,Hollywood,7.6
+Road to Perdition,Crime Drama Thriller,mafia gangster organized crime hitman family loyalty revenge,Hollywood,7.7
+Public Enemies,Crime Drama,gangster organized crime bank robbery police pursuit,Hollywood,7.0
+The Untouchables,Crime Drama Thriller,mafia gangster organized crime prohibition police corruption,Hollywood,7.8
+Satya,Crime Drama,gangster mafia organized crime power betrayal police,Bollywood,8.3
+Company,Crime Drama,gangster mafia organized crime power betrayal police,Bollywood,8.0
+D,Crime Drama,gangster mafia organized crime power betrayal police,Bollywood,
+Vaastav: The Reality,Crime Drama,gangster mafia organized crime power betrayal police,Bollywood,8.0
+Gangs of Wasseypur,Crime Drama,gangster mafia organized crime power betrayal police,Bollywood,8.2
+Gangs of Wasseypur – Part 2,Crime Drama,gangster mafia organized crime power betrayal police,Bollywood,8.2
+Shootout at Lokhandwala,Crime Drama,gangster mafia organized crime power betrayal police,Bollywood,7.1
+Once Upon a Time in Mumbaai,Crime Drama,gangster mafia organized crime power betrayal police,Bollywood,
+Raees,Crime Drama,gangster mafia organized crime power betrayal police,Bollywood,6.6
+Agneepath,Crime Drama,gangster mafia organized crime power betrayal police,Bollywood,
+Sarkar,Crime Drama,gangster mafia organized crime power betrayal police,Bollywood,7.6
+Sarkar Raj,Crime Drama,gangster mafia organized crime power betrayal police,Bollywood,6.7
+Mumbai Saga,Crime Drama,gangster mafia organized crime power betrayal police,Bollywood,
+Daddy,Crime Drama,gangster mafia organized crime power betrayal police,Bollywood,
+Gangubai Kathiawadi,Crime Drama,gangster mafia organized crime power betrayal police,Bollywood,
+Maqbool,Crime Drama,gangster mafia organized crime power betrayal police,Bollywood,
+Omkara,Crime Drama,gangster mafia organized crime power betrayal police,Bollywood,
+Andhadhun,Mystery Thriller,investigation murder deception secrets suspense,Bollywood,8.2
+Drishyam,Mystery Thriller,investigation murder deception secrets suspense,Bollywood,8.2
+Drishyam 2,Mystery Thriller,investigation murder deception secrets suspense,Bollywood,8.2
+Kahaani,Mystery Thriller,investigation murder deception secrets suspense,Bollywood,8.1
+Kahaani 2,Mystery Thriller,investigation murder deception secrets suspense,Bollywood,
+Talaash,Mystery Thriller,investigation murder deception secrets suspense,Bollywood,7.2
+Badla,Mystery Thriller,investigation murder deception secrets suspense,Bollywood,7.7
+Ittefaq,Mystery Thriller,investigation murder deception secrets suspense,Bollywood,
+Raat Akeli Hai,Mystery Thriller,investigation murder deception secrets suspense,Bollywood,
+Monica O My Darling,Mystery Thriller,investigation murder deception secrets suspense,Bollywood,
+Jaane Jaan,Mystery Thriller,investigation murder deception secrets suspense,Bollywood,
+Haseen Dillruba,Mystery Thriller,investigation murder deception secrets suspense,Bollywood,
+Phir Aayi Hasseen Dillruba,Mystery Thriller,investigation murder deception secrets suspense,Bollywood,
+Gupt,Mystery Thriller,investigation murder deception secrets suspense,Bollywood,
+Manorama Six Feet Under,Mystery Thriller,investigation murder deception secrets suspense,Bollywood,
+A Wednesday!,Mystery Thriller,investigation murder deception secrets suspense,Bollywood,8.1
+Special 26,Mystery Thriller,investigation murder deception secrets suspense,Bollywood,8.0
+Ugly,Mystery Thriller,investigation murder deception secrets suspense,Bollywood,7.9
+Talvar,Mystery Thriller,investigation murder deception secrets suspense,Bollywood,8.1
+Dilwale Dulhania Le Jayenge,Romance Drama,love relationships family separation marriage,Bollywood,
+Kuch Kuch Hota Hai,Romance Drama,love relationships family separation marriage,Bollywood,
+Kabhi Khushi Kabhie Gham,Romance Drama,love relationships family separation marriage,Bollywood,
+Kal Ho Naa Ho,Romance Drama,love relationships family separation marriage,Bollywood,
+Veer-Zaara,Romance Drama,love relationships family separation marriage,Bollywood,
+Jab We Met,Romance Drama,love relationships family separation marriage,Bollywood,7.9
+Rockstar,Romance Drama,love relationships family separation marriage,Bollywood,7.8
+Tamasha,Romance Drama,love relationships family separation marriage,Bollywood,7.3
+Ae Dil Hai Mushkil,Romance Drama,love relationships family separation marriage,Bollywood,
+Aashiqui 2,Romance Drama,love relationships family separation marriage,Bollywood,
+Lootera,Romance Drama,love relationships family separation marriage,Bollywood,
+Barfi!,Romance Drama,love relationships family separation marriage,Bollywood,8.1
+October,Romance Drama,love relationships family separation marriage,Bollywood,
+The Lunchbox,Romance Drama,love relationships family separation marriage,Bollywood,7.8
+Hum Dil De Chuke Sanam,Romance Drama,love relationships family separation marriage,Bollywood,
+Devdas,Romance Drama,love relationships family separation marriage,Bollywood,
+Mohabbatein,Romance Drama,love relationships family separation marriage,Bollywood,
+Rab Ne Bana Di Jodi,Romance Drama,love relationships family separation marriage,Bollywood,
+My Name Is Khan,Romance Drama,love relationships family separation marriage,Bollywood,
+Sanam Teri Kasam,Romance Drama,love relationships family separation marriage,Bollywood,
+Raanjhanaa,Romance Drama,love relationships family separation marriage,Bollywood,
+Laila Majnu,Romance Drama,love relationships family separation marriage,Bollywood,
+Jab Tak Hai Jaan,Romance Drama,love relationships family separation marriage,Bollywood,
+Shershaah,Romance Drama,love relationships family separation marriage,Bollywood,
+3 Idiots,Comedy Drama,friendship family humor life personal growth,Bollywood,8.4
+Munna Bhai M.B.B.S.,Comedy Drama,friendship family humor life personal growth,Bollywood,
+Lage Raho Munna Bhai,Comedy Drama,friendship family humor life personal growth,Bollywood,
+Chhichhore,Comedy Drama,friendship family humor life personal growth,Bollywood,
+PK,Comedy Drama,friendship family humor life personal growth,Bollywood,8.1
+Hindi Medium,Comedy Drama,friendship family humor life personal growth,Bollywood,
+English Vinglish,Comedy Drama,friendship family humor life personal growth,Bollywood,
+Queen,Comedy Drama,friendship family humor life personal growth,Bollywood,8.1
+Piku,Comedy Drama,friendship family humor life personal growth,Bollywood,7.6
+Dear Zindagi,Comedy Drama,friendship family humor life personal growth,Bollywood,
+Zindagi Na Milegi Dobara,Comedy Drama,friendship family humor life personal growth,Bollywood,8.2
+Dil Chahta Hai,Comedy Drama,friendship family humor life personal growth,Bollywood,8.1
+Wake Up Sid,Comedy Drama,friendship family humor life personal growth,Bollywood,
+Karwaan,Comedy Drama,friendship family humor life personal growth,Bollywood,
+Kapoor & Sons,Comedy Drama,friendship family humor life personal growth,Bollywood,
+Badhaai Ho,Comedy Drama,friendship family humor life personal growth,Bollywood,
+Bala,Comedy Drama,friendship family humor life personal growth,Bollywood,
+Dream Girl,Comedy Drama,friendship family humor life personal growth,Bollywood,
+Vicky Donor,Comedy Drama,friendship family humor life personal growth,Bollywood,
+Dum Laga Ke Haisha,Comedy Drama,friendship family humor life personal growth,Bollywood,
+Bareilly Ki Barfi,Comedy Drama,friendship family humor life personal growth,Bollywood,
+Laapataa Ladies,Comedy Drama,friendship family humor life personal growth,Bollywood,
+Do Dooni Chaar,Comedy Drama,friendship family humor life personal growth,Bollywood,
+Hera Pheri,Comedy,misunderstandings friends chaos slapstick,Bollywood,8.1
+Phir Hera Pheri,Comedy,misunderstandings friends chaos slapstick,Bollywood,7.3
+Welcome,Comedy,misunderstandings friends chaos slapstick,Bollywood,7.0
+Dhamaal,Comedy,misunderstandings friends chaos slapstick,Bollywood,
+Golmaal: Fun Unlimited,Comedy,misunderstandings friends chaos slapstick,Bollywood,
+Golmaal Returns,Comedy,misunderstandings friends chaos slapstick,Bollywood,
+Chup Chup Ke,Comedy,misunderstandings friends chaos slapstick,Bollywood,
+Hungama,Comedy,misunderstandings friends chaos slapstick,Bollywood,
+Hulchul,Comedy,misunderstandings friends chaos slapstick,Bollywood,
+Bhagam Bhag,Comedy,misunderstandings friends chaos slapstick,Bollywood,
+De Dana Dan,Comedy,misunderstandings friends chaos slapstick,Bollywood,
+Garam Masala,Comedy,misunderstandings friends chaos slapstick,Bollywood,
+Andaz Apna Apna,Comedy,misunderstandings friends chaos slapstick,Bollywood,
+Fukrey,Comedy,misunderstandings friends chaos slapstick,Bollywood,
+Fukrey Returns,Comedy,misunderstandings friends chaos slapstick,Bollywood,
+Housefull,Comedy,misunderstandings friends chaos slapstick,Bollywood,
+Malamaal Weekly,Comedy,misunderstandings friends chaos slapstick,Bollywood,
+Khosla Ka Ghosla,Comedy,misunderstandings friends chaos slapstick,Bollywood,
+Pathaan,Action Thriller,espionage mission agents combat conspiracy,Bollywood,
+Tiger 3,Action Thriller,espionage mission agents combat conspiracy,Bollywood,
+Ek Tha Tiger,Action Thriller,espionage mission agents combat conspiracy,Bollywood,
+Tiger Zinda Hai,Action Thriller,espionage mission agents combat conspiracy,Bollywood,
+War,Action Thriller,espionage mission agents combat conspiracy,Bollywood,
+Baby,Action Thriller,espionage mission agents combat conspiracy,Bollywood,
+Naam Shabana,Action Thriller,espionage mission agents combat conspiracy,Bollywood,
+Raazi,Action Thriller,espionage mission agents combat conspiracy,Bollywood,
+Mission Majnu,Action Thriller,espionage mission agents combat conspiracy,Bollywood,
+Phantom,Action Thriller,espionage mission agents combat conspiracy,Bollywood,
+D-Day,Action Thriller,espionage mission agents combat conspiracy,Bollywood,
+Holiday: A Soldier Is Never Off Duty,Action Thriller,espionage mission agents combat conspiracy,Bollywood,
+Bell Bottom,Action Thriller,espionage mission agents combat conspiracy,Bollywood,
+Force,Action Thriller,espionage mission agents combat conspiracy,Bollywood,
+Force 2,Action Thriller,espionage mission agents combat conspiracy,Bollywood,
+Madras Cafe,Action Thriller,espionage mission agents combat conspiracy,Bollywood,
+Dhoom,Action Thriller,espionage mission agents combat conspiracy,Bollywood,
+Dhoom 2,Action Thriller,espionage mission agents combat conspiracy,Bollywood,
+Dhoom 3,Action Thriller,espionage mission agents combat conspiracy,Bollywood,
+Don,Action Thriller,espionage mission agents combat conspiracy,Bollywood,
+Don 2,Action Thriller,espionage mission agents combat conspiracy,Bollywood,
+Jawan,Action Thriller,espionage mission agents combat conspiracy,Bollywood,
+Kill,Action Thriller,espionage mission agents combat conspiracy,Bollywood,
+Dangal,Drama,ambition adversity society family perseverance,Bollywood,8.3
+Taare Zameen Par,Drama,ambition adversity society family perseverance,Bollywood,8.3
+Swades,Drama,ambition adversity society family perseverance,Bollywood,8.2
+Lagaan,Drama,ambition adversity society family perseverance,Bollywood,8.1
+Chak De! India,Drama,ambition adversity society family perseverance,Bollywood,8.1
+Bhaag Milkha Bhaag,Drama,ambition adversity society family perseverance,Bollywood,
+Mary Kom,Drama,ambition adversity society family perseverance,Bollywood,
+Iqbal,Drama,ambition adversity society family perseverance,Bollywood,
+Udaan,Drama,ambition adversity society family perseverance,Bollywood,
+Gully Boy,Drama,ambition adversity society family perseverance,Bollywood,
+Super 30,Drama,ambition adversity society family perseverance,Bollywood,
+12th Fail,Drama,ambition adversity society family perseverance,Bollywood,8.8
+Sardar Udham,Drama,ambition adversity society family perseverance,Bollywood,
+Sarbjit,Drama,ambition adversity society family perseverance,Bollywood,
+Neerja,Drama,ambition adversity society family perseverance,Bollywood,
+Pad Man,Drama,ambition adversity society family perseverance,Bollywood,
+Article 15,Drama,ambition adversity society family perseverance,Bollywood,8.1
+Pink,Drama,ambition adversity society family perseverance,Bollywood,
+Thappad,Drama,ambition adversity society family perseverance,Bollywood,
+Mulk,Drama,ambition adversity society family perseverance,Bollywood,
+Masaan,Drama,ambition adversity society family perseverance,Bollywood,
+Black,Drama,ambition adversity society family perseverance,Bollywood,
+Guzaarish,Drama,ambition adversity society family perseverance,Bollywood,
+Anand,Drama,ambition adversity society family perseverance,Bollywood,
+Mother India,Drama,ambition adversity society family perseverance,Bollywood,
+Paan Singh Tomar,Drama,ambition adversity society family perseverance,Bollywood,
+Kaagaz,Drama,ambition adversity society family perseverance,Bollywood,
+Jersey,Drama,ambition adversity society family perseverance,Bollywood,
+83,Drama,ambition adversity society family perseverance,Bollywood,
+Bhoot,Horror Thriller,supernatural ghosts haunting fear,Bollywood,
+Raaz,Horror Thriller,supernatural ghosts haunting fear,Bollywood,
+1920,Horror Thriller,supernatural ghosts haunting fear,Bollywood,
+Pari,Horror Thriller,supernatural ghosts haunting fear,Bollywood,
+Tumbbad,Horror Thriller,supernatural ghosts haunting fear,Bollywood,8.2
+13B,Horror Thriller,supernatural ghosts haunting fear,Bollywood,
+Ragini MMS,Horror Thriller,supernatural ghosts haunting fear,Bollywood,
+Haunted – 3D,Horror Thriller,supernatural ghosts haunting fear,Bollywood,
+Raat,Horror Thriller,supernatural ghosts haunting fear,Bollywood,
+Darna Mana Hai,Horror Thriller,supernatural ghosts haunting fear,Bollywood,
+Darna Zaroori Hai,Horror Thriller,supernatural ghosts haunting fear,Bollywood,
+Bulbbul,Horror Thriller,supernatural ghosts haunting fear,Bollywood,
+Chhorii,Horror Thriller,supernatural ghosts haunting fear,Bollywood,
+Stree,Horror Comedy,ghost supernatural humor village,Bollywood,7.5
+Stree 2,Horror Comedy,ghost supernatural humor village,Bollywood,
+Bhediya,Horror Comedy,ghost supernatural humor village,Bollywood,
+Munjya,Horror Comedy,ghost supernatural humor village,Bollywood,
+Bhool Bhulaiyaa,Horror Comedy,ghost supernatural humor village,Bollywood,7.4
+Bhool Bhulaiyaa 2,Horror Comedy,ghost supernatural humor village,Bollywood,
+Roohi,Horror Comedy,ghost supernatural humor village,Bollywood,
+Go Goa Gone,Horror Comedy,ghost supernatural humor village,Bollywood,
+Koi... Mil Gaya,Science Fiction Action,technology superpowers science future,Bollywood,
+Krrish,Science Fiction Action,technology superpowers science future,Bollywood,
+Krrish 3,Science Fiction Action,technology superpowers science future,Bollywood,
+Ra.One,Science Fiction Action,technology superpowers science future,Bollywood,
+Attack: Part 1,Science Fiction Action,technology superpowers science future,Bollywood,
+Mr. India,Science Fiction Action,technology superpowers science future,Bollywood,
+Love Story 2050,Science Fiction Action,technology superpowers science future,Bollywood,
+The Godfather Part III,Crime Drama,gangster mafia organized crime power betrayal police,Hollywood,
+The Long Good Friday,Crime Drama,gangster mafia organized crime power betrayal police,Hollywood,
+Miller’s Crossing,Crime Drama,gangster mafia organized crime power betrayal police,Hollywood,
+Bugsy,Crime Drama,gangster mafia organized crime power betrayal police,Hollywood,
+The Krays,Crime Drama,gangster mafia organized crime power betrayal police,Hollywood,
+The Cotton Club,Crime Drama,gangster mafia organized crime power betrayal police,Hollywood,
+A Most Violent Year,Crime Drama,gangster mafia organized crime power betrayal police,Hollywood,
+Black Mass,Crime Drama,gangster mafia organized crime power betrayal police,Hollywood,
+The Many Saints of Newark,Crime Drama,gangster mafia organized crime power betrayal police,Hollywood,
+The Outfit,Crime Drama,gangster mafia organized crime power betrayal police,Hollywood,
+The Funeral,Crime Drama,gangster mafia organized crime power betrayal police,Hollywood,
+Killing Them Softly,Crime Drama,gangster mafia organized crime power betrayal police,Hollywood,
+Heat,Crime Thriller,heist robbery police pursuit criminals,Hollywood,8.3
+The Town,Crime Thriller,heist robbery police pursuit criminals,Hollywood,
+Inside Man,Crime Thriller,heist robbery police pursuit criminals,Hollywood,
+Ocean’s Eleven,Crime Thriller,heist robbery police pursuit criminals,Hollywood,
+Ocean’s Twelve,Crime Thriller,heist robbery police pursuit criminals,Hollywood,
+Ocean’s Thirteen,Crime Thriller,heist robbery police pursuit criminals,Hollywood,
+Den of Thieves,Crime Thriller,heist robbery police pursuit criminals,Hollywood,
+Baby Driver,Crime Thriller,heist robbery police pursuit criminals,Hollywood,
+The Italian Job,Crime Thriller,heist robbery police pursuit criminals,Hollywood,
+Reservoir Dogs,Crime Thriller,heist robbery police pursuit criminals,Hollywood,
+Pulp Fiction,Crime Thriller,heist robbery police pursuit criminals,Hollywood,8.9
+Jackie Brown,Crime Thriller,heist robbery police pursuit criminals,Hollywood,
+Hell or High Water,Crime Thriller,heist robbery police pursuit criminals,Hollywood,
+Logan Lucky,Crime Thriller,heist robbery police pursuit criminals,Hollywood,
+Point Break,Crime Thriller,heist robbery police pursuit criminals,Hollywood,
+The Usual Suspects,Crime Thriller,heist robbery police pursuit criminals,Hollywood,
+Se7en,Mystery Thriller,investigation murder deception secrets psychological suspense,Hollywood,8.6
+Zodiac,Mystery Thriller,investigation murder deception secrets psychological suspense,Hollywood,7.7
+Prisoners,Mystery Thriller,investigation murder deception secrets psychological suspense,Hollywood,8.2
+Gone Girl,Mystery Thriller,investigation murder deception secrets psychological suspense,Hollywood,8.1
+Memento,Mystery Thriller,investigation murder deception secrets psychological suspense,Hollywood,8.4
+The Girl with the Dragon Tattoo,Mystery Thriller,investigation murder deception secrets psychological suspense,Hollywood,
+Mystic River,Mystery Thriller,investigation murder deception secrets psychological suspense,Hollywood,
+The Silence of the Lambs,Mystery Thriller,investigation murder deception secrets psychological suspense,Hollywood,8.6
+Red Dragon,Mystery Thriller,investigation murder deception secrets psychological suspense,Hollywood,
+Knives Out,Mystery Thriller,investigation murder deception secrets psychological suspense,Hollywood,
+Glass Onion,Mystery Thriller,investigation murder deception secrets psychological suspense,Hollywood,
+The Sixth Sense,Mystery Thriller,investigation murder deception secrets psychological suspense,Hollywood,
+Identity,Mystery Thriller,investigation murder deception secrets psychological suspense,Hollywood,
+The Game,Mystery Thriller,investigation murder deception secrets psychological suspense,Hollywood,
+Searching,Mystery Thriller,investigation murder deception secrets psychological suspense,Hollywood,
+Missing,Mystery Thriller,investigation murder deception secrets psychological suspense,Hollywood,
+Nightcrawler,Mystery Thriller,investigation murder deception secrets psychological suspense,Hollywood,
+The Machinist,Mystery Thriller,investigation murder deception secrets psychological suspense,Hollywood,
+Black Swan,Mystery Thriller,investigation murder deception secrets psychological suspense,Hollywood,
+The Others,Mystery Thriller,investigation murder deception secrets psychological suspense,Hollywood,
+2001: A Space Odyssey,Science Fiction Adventure,space alien exploration technology survival,Hollywood,
+Alien,Science Fiction Adventure,space alien exploration technology survival,Hollywood,
+Aliens,Science Fiction Adventure,space alien exploration technology survival,Hollywood,
+Prometheus,Science Fiction Adventure,space alien exploration technology survival,Hollywood,
+Alien: Covenant,Science Fiction Adventure,space alien exploration technology survival,Hollywood,
+Sunshine,Science Fiction Adventure,space alien exploration technology survival,Hollywood,
+Ad Astra,Science Fiction Adventure,space alien exploration technology survival,Hollywood,
+Contact,Science Fiction Adventure,space alien exploration technology survival,Hollywood,
+Moon,Science Fiction Adventure,space alien exploration technology survival,Hollywood,
+Passengers,Science Fiction Adventure,space alien exploration technology survival,Hollywood,
+Oblivion,Science Fiction Adventure,space alien exploration technology survival,Hollywood,
+Dune,Science Fiction Adventure,space alien exploration technology survival,Hollywood,8.0
+Dune: Part Two,Science Fiction Adventure,space alien exploration technology survival,Hollywood,8.8
+Star Wars: A New Hope,Science Fiction Adventure,space alien exploration technology survival,Hollywood,
+The Empire Strikes Back,Science Fiction Adventure,space alien exploration technology survival,Hollywood,
+Return of the Jedi,Science Fiction Adventure,space alien exploration technology survival,Hollywood,
+Rogue One,Science Fiction Adventure,space alien exploration technology survival,Hollywood,
+Star Trek,Science Fiction Adventure,space alien exploration technology survival,Hollywood,
+Star Trek Into Darkness,Science Fiction Adventure,space alien exploration technology survival,Hollywood,
+Guardians of the Galaxy,Science Fiction Adventure,space alien exploration technology survival,Hollywood,
+Blade Runner,Science Fiction Thriller,artificial intelligence technology dystopia time identity,Hollywood,
+Blade Runner 2049,Science Fiction Thriller,artificial intelligence technology dystopia time identity,Hollywood,
+Ex Machina,Science Fiction Thriller,artificial intelligence technology dystopia time identity,Hollywood,
+Her,Science Fiction Thriller,artificial intelligence technology dystopia time identity,Hollywood,
+Minority Report,Science Fiction Thriller,artificial intelligence technology dystopia time identity,Hollywood,
+Looper,Science Fiction Thriller,artificial intelligence technology dystopia time identity,Hollywood,
+Source Code,Science Fiction Thriller,artificial intelligence technology dystopia time identity,Hollywood,
+Predestination,Science Fiction Thriller,artificial intelligence technology dystopia time identity,Hollywood,
+Edge of Tomorrow,Science Fiction Thriller,artificial intelligence technology dystopia time identity,Hollywood,
+The Terminator,Science Fiction Thriller,artificial intelligence technology dystopia time identity,Hollywood,
+Terminator 2: Judgment Day,Science Fiction Thriller,artificial intelligence technology dystopia time identity,Hollywood,
+District 9,Science Fiction Thriller,artificial intelligence technology dystopia time identity,Hollywood,
+Elysium,Science Fiction Thriller,artificial intelligence technology dystopia time identity,Hollywood,
+Children of Men,Science Fiction Thriller,artificial intelligence technology dystopia time identity,Hollywood,
+Gattaca,Science Fiction Thriller,artificial intelligence technology dystopia time identity,Hollywood,
+"I, Robot",Science Fiction Thriller,artificial intelligence technology dystopia time identity,Hollywood,
+Upgrade,Science Fiction Thriller,artificial intelligence technology dystopia time identity,Hollywood,
+Limitless,Science Fiction Thriller,artificial intelligence technology dystopia time identity,Hollywood,
+Coherence,Science Fiction Thriller,artificial intelligence technology dystopia time identity,Hollywood,
+Dark City,Science Fiction Thriller,artificial intelligence technology dystopia time identity,Hollywood,
+Total Recall,Science Fiction Thriller,artificial intelligence technology dystopia time identity,Hollywood,
+John Wick,Action Thriller,assassin espionage mission revenge combat,Hollywood,7.4
+John Wick: Chapter 2,Action Thriller,assassin espionage mission revenge combat,Hollywood,
+John Wick: Chapter 3 – Parabellum,Action Thriller,assassin espionage mission revenge combat,Hollywood,
+John Wick: Chapter 4,Action Thriller,assassin espionage mission revenge combat,Hollywood,7.7
+The Bourne Identity,Action Thriller,assassin espionage mission revenge combat,Hollywood,
+The Bourne Supremacy,Action Thriller,assassin espionage mission revenge combat,Hollywood,
+The Bourne Ultimatum,Action Thriller,assassin espionage mission revenge combat,Hollywood,
+Mission: Impossible,Action Thriller,assassin espionage mission revenge combat,Hollywood,
+Mission: Impossible – Fallout,Action Thriller,assassin espionage mission revenge combat,Hollywood,7.7
+Skyfall,Action Thriller,assassin espionage mission revenge combat,Hollywood,
+Casino Royale,Action Thriller,assassin espionage mission revenge combat,Hollywood,
+Spectre,Action Thriller,assassin espionage mission revenge combat,Hollywood,
+No Time to Die,Action Thriller,assassin espionage mission revenge combat,Hollywood,
+Taken,Action Thriller,assassin espionage mission revenge combat,Hollywood,
+The Equalizer,Action Thriller,assassin espionage mission revenge combat,Hollywood,
+The Equalizer 2,Action Thriller,assassin espionage mission revenge combat,Hollywood,
+Atomic Blonde,Action Thriller,assassin espionage mission revenge combat,Hollywood,
+Nobody,Action Thriller,assassin espionage mission revenge combat,Hollywood,
+Extraction,Action Thriller,assassin espionage mission revenge combat,Hollywood,
+Extraction 2,Action Thriller,assassin espionage mission revenge combat,Hollywood,
+The Transporter,Action Thriller,assassin espionage mission revenge combat,Hollywood,
+Die Hard,Action Thriller,assassin espionage mission revenge combat,Hollywood,
+Gladiator,Action Adventure,hero quest battles survival adventure,Hollywood,8.5
+Braveheart,Action Adventure,hero quest battles survival adventure,Hollywood,
+300,Action Adventure,hero quest battles survival adventure,Hollywood,
+Troy,Action Adventure,hero quest battles survival adventure,Hollywood,
+Kingdom of Heaven,Action Adventure,hero quest battles survival adventure,Hollywood,
+The Last Samurai,Action Adventure,hero quest battles survival adventure,Hollywood,
+Mad Max: Fury Road,Action Adventure,hero quest battles survival adventure,Hollywood,8.1
+Furiosa,Action Adventure,hero quest battles survival adventure,Hollywood,
+Raiders of the Lost Ark,Action Adventure,hero quest battles survival adventure,Hollywood,
+Indiana Jones and the Last Crusade,Action Adventure,hero quest battles survival adventure,Hollywood,
+The Mummy,Action Adventure,hero quest battles survival adventure,Hollywood,
+Pirates of the Caribbean: The Curse of the Black Pearl,Action Adventure,hero quest battles survival adventure,Hollywood,
+National Treasure,Action Adventure,hero quest battles survival adventure,Hollywood,
+Uncharted,Action Adventure,hero quest battles survival adventure,Hollywood,
+Top Gun,Action Adventure,hero quest battles survival adventure,Hollywood,
+Top Gun: Maverick,Action Adventure,hero quest battles survival adventure,Hollywood,
+Before Sunrise,Romance Drama,love relationships separation personal growth,Hollywood,
+Before Sunset,Romance Drama,love relationships separation personal growth,Hollywood,
+Before Midnight,Romance Drama,love relationships separation personal growth,Hollywood,
+A Walk to Remember,Romance Drama,love relationships separation personal growth,Hollywood,
+Me Before You,Romance Drama,love relationships separation personal growth,Hollywood,
+The Fault in Our Stars,Romance Drama,love relationships separation personal growth,Hollywood,
+Blue Valentine,Romance Drama,love relationships separation personal growth,Hollywood,
+Eternal Sunshine of the Spotless Mind,Romance Drama,love relationships separation personal growth,Hollywood,
+A Star Is Born,Romance Drama,love relationships separation personal growth,Hollywood,
+The Time Traveler’s Wife,Romance Drama,love relationships separation personal growth,Hollywood,
+One Day,Romance Drama,love relationships separation personal growth,Hollywood,
+The Age of Adaline,Romance Drama,love relationships separation personal growth,Hollywood,
+Brooklyn,Romance Drama,love relationships separation personal growth,Hollywood,
+Past Lives,Romance Drama,love relationships separation personal growth,Hollywood,
+The Bridges of Madison County,Romance Drama,love relationships separation personal growth,Hollywood,
+Brokeback Mountain,Romance Drama,love relationships separation personal growth,Hollywood,
+The English Patient,Romance Drama,love relationships separation personal growth,Hollywood,
+Notting Hill,Romance Comedy,dating relationships love humor,Hollywood,
+Pretty Woman,Romance Comedy,dating relationships love humor,Hollywood,
+When Harry Met Sally,Romance Comedy,dating relationships love humor,Hollywood,
+Sleepless in Seattle,Romance Comedy,dating relationships love humor,Hollywood,
+You’ve Got Mail,Romance Comedy,dating relationships love humor,Hollywood,
+10 Things I Hate About You,Romance Comedy,dating relationships love humor,Hollywood,
+The Proposal,Romance Comedy,dating relationships love humor,Hollywood,
+Crazy Rich Asians,Romance Comedy,dating relationships love humor,Hollywood,
+Crazy Stupid Love,Romance Comedy,dating relationships love humor,Hollywood,
+How to Lose a Guy in 10 Days,Romance Comedy,dating relationships love humor,Hollywood,
+50 First Dates,Romance Comedy,dating relationships love humor,Hollywood,
+Love Actually,Romance Comedy,dating relationships love humor,Hollywood,
+The Holiday,Romance Comedy,dating relationships love humor,Hollywood,
+About Time,Romance Comedy,dating relationships love humor,Hollywood,
+Set It Up,Romance Comedy,dating relationships love humor,Hollywood,
+Palm Springs,Romance Comedy,dating relationships love humor,Hollywood,
+The Shawshank Redemption,Drama,personal growth adversity friendship ambition society,Hollywood,9.3
+Forrest Gump,Drama,personal growth adversity friendship ambition society,Hollywood,8.8
+The Green Mile,Drama,personal growth adversity friendship ambition society,Hollywood,8.6
+Good Will Hunting,Drama,personal growth adversity friendship ambition society,Hollywood,
+Dead Poets Society,Drama,personal growth adversity friendship ambition society,Hollywood,
+The Pursuit of Happyness,Drama,personal growth adversity friendship ambition society,Hollywood,
+A Beautiful Mind,Drama,personal growth adversity friendship ambition society,Hollywood,
+The Social Network,Drama,personal growth adversity friendship ambition society,Hollywood,
+Whiplash,Drama,personal growth adversity friendship ambition society,Hollywood,8.5
+The Truman Show,Drama,personal growth adversity friendship ambition society,Hollywood,8.2
+The Imitation Game,Drama,personal growth adversity friendship ambition society,Hollywood,8.0
+The Theory of Everything,Drama,personal growth adversity friendship ambition society,Hollywood,7.7
+The King’s Speech,Drama,personal growth adversity friendship ambition society,Hollywood,
+The Help,Drama,personal growth adversity friendship ambition society,Hollywood,
+The Blind Side,Drama,personal growth adversity friendship ambition society,Hollywood,
+Moneyball,Drama,personal growth adversity friendship ambition society,Hollywood,7.6
+Rocky,Drama,personal growth adversity friendship ambition society,Hollywood,8.1
+Creed,Drama,personal growth adversity friendship ambition society,Hollywood,
+The Wrestler,Drama,personal growth adversity friendship ambition society,Hollywood,
+Million Dollar Baby,Drama,personal growth adversity friendship ambition society,Hollywood,
+The Whale,Drama,personal growth adversity friendship ambition society,Hollywood,
+Manchester by the Sea,Drama,personal growth adversity friendship ambition society,Hollywood,
+Nomadland,Drama,personal growth adversity friendship ambition society,Hollywood,
+The Father,Drama,personal growth adversity friendship ambition society,Hollywood,
+The Exorcist,Horror Thriller,supernatural haunting ghosts fear survival,Hollywood,8.1
+The Shining,Horror Thriller,supernatural haunting ghosts fear survival,Hollywood,8.4
+Doctor Sleep,Horror Thriller,supernatural haunting ghosts fear survival,Hollywood,
+Sinister,Horror Thriller,supernatural haunting ghosts fear survival,Hollywood,
+The Ring,Horror Thriller,supernatural haunting ghosts fear survival,Hollywood,
+The Grudge,Horror Thriller,supernatural haunting ghosts fear survival,Hollywood,
+The Babadook,Horror Thriller,supernatural haunting ghosts fear survival,Hollywood,
+Hereditary,Horror Thriller,supernatural haunting ghosts fear survival,Hollywood,7.3
+Midsommar,Horror Thriller,supernatural haunting ghosts fear survival,Hollywood,7.1
+The Witch,Horror Thriller,supernatural haunting ghosts fear survival,Hollywood,7.0
+The Nun,Horror Thriller,supernatural haunting ghosts fear survival,Hollywood,
+The Conjuring 2,Horror Thriller,supernatural haunting ghosts fear survival,Hollywood,
+Annabelle: Creation,Horror Thriller,supernatural haunting ghosts fear survival,Hollywood,
+Poltergeist,Horror Thriller,supernatural haunting ghosts fear survival,Hollywood,
+Oculus,Horror Thriller,supernatural haunting ghosts fear survival,Hollywood,
+Lights Out,Horror Thriller,supernatural haunting ghosts fear survival,Hollywood,
+Smile,Horror Thriller,supernatural haunting ghosts fear survival,Hollywood,
+Talk to Me,Horror Thriller,supernatural haunting ghosts fear survival,Hollywood,
+The Autopsy of Jane Doe,Horror Thriller,supernatural haunting ghosts fear survival,Hollywood,
+The Haunting in Connecticut,Horror Thriller,supernatural haunting ghosts fear survival,Hollywood,
+Shrek,Animation Adventure,family friendship adventure growth,Hollywood,
+Shrek 2,Animation Adventure,family friendship adventure growth,Hollywood,
+Kung Fu Panda,Animation Adventure,family friendship adventure growth,Hollywood,
+Kung Fu Panda 2,Animation Adventure,family friendship adventure growth,Hollywood,
+How to Train Your Dragon,Animation Adventure,family friendship adventure growth,Hollywood,
+How to Train Your Dragon 2,Animation Adventure,family friendship adventure growth,Hollywood,
+Coco,Animation Adventure,family friendship adventure growth,Hollywood,8.4
+Ratatouille,Animation Adventure,family friendship adventure growth,Hollywood,8.1
+WALL-E,Animation Adventure,family friendship adventure growth,Hollywood,8.4
+The Incredibles,Animation Adventure,family friendship adventure growth,Hollywood,8.0
+Incredibles 2,Animation Adventure,family friendship adventure growth,Hollywood,
+"Monsters, Inc.",Animation Adventure,family friendship adventure growth,Hollywood,
+Monsters University,Animation Adventure,family friendship adventure growth,Hollywood,
+Cars,Animation Adventure,family friendship adventure growth,Hollywood,
+Cars 2,Animation Adventure,family friendship adventure growth,Hollywood,
+Toy Story 2,Animation Adventure,family friendship adventure growth,Hollywood,7.9
+Toy Story 3,Animation Adventure,family friendship adventure growth,Hollywood,8.3
+Toy Story 4,Animation Adventure,family friendship adventure growth,Hollywood,7.7
+Soul,Animation Adventure,family friendship adventure growth,Hollywood,8.0
+Luca,Animation Adventure,family friendship adventure growth,Hollywood,
+Turning Red,Animation Adventure,family friendship adventure growth,Hollywood,
+Encanto,Animation Adventure,family friendship adventure growth,Hollywood,
+Zootopia,Animation Adventure,family friendship adventure growth,Hollywood,8.0
+Big Hero 6,Animation Adventure,family friendship adventure growth,Hollywood,
+Tangled,Animation Adventure,family friendship adventure growth,Hollywood,
+Frozen II,Animation Adventure,family friendship adventure growth,Hollywood,
+Inside Out 2,Animation Adventure,family friendship adventure growth,Hollywood,
+Spider-Man: Into the Spider-Verse,Animation Adventure,family friendship adventure growth,Hollywood,
+Spider-Man: Across the Spider-Verse,Animation Adventure,family friendship adventure growth,Hollywood,
+Harry Potter and the Chamber of Secrets,Fantasy Adventure,magic quest mythology friendship,Hollywood,
+Harry Potter and the Prisoner of Azkaban,Fantasy Adventure,magic quest mythology friendship,Hollywood,
+Harry Potter and the Goblet of Fire,Fantasy Adventure,magic quest mythology friendship,Hollywood,
+Harry Potter and the Order of the Phoenix,Fantasy Adventure,magic quest mythology friendship,Hollywood,
+Harry Potter and the Half-Blood Prince,Fantasy Adventure,magic quest mythology friendship,Hollywood,
+Harry Potter and the Deathly Hallows – Part 1,Fantasy Adventure,magic quest mythology friendship,Hollywood,
+Harry Potter and the Deathly Hallows – Part 2,Fantasy Adventure,magic quest mythology friendship,Hollywood,
+The Lord of the Rings: The Two Towers,Fantasy Adventure,magic quest mythology friendship,Hollywood,
+The Lord of the Rings: The Return of the King,Fantasy Adventure,magic quest mythology friendship,Hollywood,
+The Hobbit: An Unexpected Journey,Fantasy Adventure,magic quest mythology friendship,Hollywood,
+The Hobbit: The Desolation of Smaug,Fantasy Adventure,magic quest mythology friendship,Hollywood,
+The Hobbit: The Battle of the Five Armies,Fantasy Adventure,magic quest mythology friendship,Hollywood,
+"The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",Fantasy Adventure,magic quest mythology friendship,Hollywood,
+Stardust,Fantasy Adventure,magic quest mythology friendship,Hollywood,
+The Princess Bride,Fantasy Adventure,magic quest mythology friendship,Hollywood,
+The Hangover,Comedy,friends chaos humor misadventures,Hollywood,7.7
+The Hangover Part II,Comedy,friends chaos humor misadventures,Hollywood,
+Superbad,Comedy,friends chaos humor misadventures,Hollywood,7.6
+21 Jump Street,Comedy,friends chaos humor misadventures,Hollywood,
+22 Jump Street,Comedy,friends chaos humor misadventures,Hollywood,
+Dumb and Dumber,Comedy,friends chaos humor misadventures,Hollywood,
+Bruce Almighty,Comedy,friends chaos humor misadventures,Hollywood,
+Yes Man,Comedy,friends chaos humor misadventures,Hollywood,
+Liar Liar,Comedy,friends chaos humor misadventures,Hollywood,
+The Mask,Comedy,friends chaos humor misadventures,Hollywood,
+Home Alone,Comedy,friends chaos humor misadventures,Hollywood,7.7
+Home Alone 2: Lost in New York,Comedy,friends chaos humor misadventures,Hollywood,
+Mrs. Doubtfire,Comedy,friends chaos humor misadventures,Hollywood,
+School of Rock,Comedy,friends chaos humor misadventures,Hollywood,
+Mean Girls,Comedy,friends chaos humor misadventures,Hollywood,7.1
+Clueless,Comedy,friends chaos humor misadventures,Hollywood,
+Legally Blonde,Comedy,friends chaos humor misadventures,Hollywood,
+Bridesmaids,Comedy,friends chaos humor misadventures,Hollywood,
+Game Night,Comedy,friends chaos humor misadventures,Hollywood,
+Horrible Bosses,Comedy,friends chaos humor misadventures,Hollywood,
+The Conversation,Mystery Thriller Drama,surveillance paranoia audio recording conspiracy privacy,Hollywood,7.7
+Thief,Crime Thriller Drama,professional safecracker heist organized crime betrayal,Hollywood,7.4
+Miller's Crossing,Crime Drama Thriller,gangsters mafia prohibition mob loyalty betrayal,Hollywood,7.7
+A Prophet,Crime Drama,prison organized crime mafia gang rise survival,Hollywood,7.8
+The Drop,Crime Drama Thriller,mob money laundering robbery criminal underworld,Hollywood,7.0
+Layer Cake,Crime Thriller,drug dealer organized crime gangsters betrayal,Hollywood,7.3
+Wind River,Crime Mystery Thriller,murder investigation snow wilderness detective,Hollywood,7.7
+The Guilty,Crime Thriller,emergency dispatcher kidnapping phone investigation,Hollywood,6.3
+Primer,Science Fiction Thriller,time travel engineering paradox friendship,Hollywood,6.8
+The Abyss,Science Fiction Adventure Thriller,deep ocean aliens rescue submarine,Hollywood,7.5
+The Iron Giant,Animation Science Fiction Adventure,robot friendship childhood sacrifice,Hollywood,8.1
+Klaus,Animation Comedy Adventure,postal worker friendship kindness christmas,Hollywood,8.2
+Fantastic Mr. Fox,Animation Comedy Adventure,fox family theft farmers clever plans,Hollywood,7.9
+Isle of Dogs,Animation Adventure Comedy,dogs island rescue friendship,Hollywood,7.8
+The Mitchells vs. the Machines,Animation Science Fiction Comedy,family road trip robots technology uprising,Hollywood,7.6
+The Wild Robot,Animation Science Fiction Adventure,robot wilderness adoption animal friendship,Hollywood,8.2
+The Big Sick,Romance Comedy Drama,intercultural relationship illness family,Hollywood,7.5
+The Holdovers,Comedy Drama,boarding school holidays loneliness friendship,Hollywood,7.9
+Little Miss Sunshine,Comedy Drama,family road trip beauty contest dreams,Hollywood,7.8
+The Menu,Thriller Comedy Horror,restaurant chef satire class revenge,Hollywood,7.2
+Ready or Not,Horror Thriller Comedy,wedding wealthy family survival ritual,Hollywood,6.8
+The Descent,Horror Adventure Thriller,cave exploration monsters survival friendship,Hollywood,7.2
+The Invisible Man,Horror Science Fiction Thriller,abuse invisibility stalking survival,Hollywood,7.1
+Kaun?,Mystery Thriller Horror,isolated house stranger serial killer suspense,Bollywood,7.8
+Johnny Gaddaar,Crime Thriller,gang robbery betrayal greed murder,Bollywood,7.9
+Ek Hasina Thi,Crime Thriller Drama,betrayal prison revenge criminal conspiracy,Bollywood,7.5
+Ab Tak Chhappan,Crime Thriller Drama,police encounter organized crime corruption,Bollywood,7.8
+Sehar,Crime Drama Thriller,police task force organized crime gangsters,Bollywood,7.7
+Haasil,Crime Drama Romance,student politics gang rivalry love,Bollywood,7.6
+Shool,Crime Drama Action,honest police officer political corruption violence,Bollywood,7.7
+Drohkaal,Crime Thriller Drama,undercover police terrorism loyalty,Bollywood,7.6
+Aamir,Thriller Drama,doctor coercion conspiracy moral choice,Bollywood,7.6
+No One Killed Jessica,Crime Drama Thriller,murder justice journalism court,Bollywood,7.2
+Shahid,Crime Drama,lawyer human rights justice discrimination,Bollywood,8.2
+Aligarh,Drama,professor privacy discrimination friendship,Bollywood,7.8
+Dor,Drama,friendship grief forgiveness rural women,Bollywood,7.9
+Manjhi: The Mountain Man,Drama Romance,love loss mountain determination,Bollywood,8.0
+Stanley Ka Dabba,Comedy Drama,school childhood lunch friendship,Bollywood,7.8
+Chillar Party,Comedy Drama,children friendship stray dog community,Bollywood,7.5
+Khosla Ka Ghosla!,Comedy Crime Drama,family property fraud clever revenge,Bollywood,8.3
+Oye Lucky! Lucky Oye!,Comedy Crime Drama,thief ambition social class deception,Bollywood,7.7
+Bheja Fry,Comedy,dinner party misunderstandings singer,Bollywood,7.6
+Mithya,Comedy Crime Thriller,actor gangster mistaken identity deception,Bollywood,7.0
+Dasvidaniya,Comedy Drama,terminal illness bucket list friendship,Bollywood,7.8
+Rocket Singh: Salesman of the Year,Comedy Drama,sales business ethics entrepreneurship,Bollywood,7.5
+Ankhon Dekhi,Comedy Drama,family philosophy truth experience,Bollywood,7.9
+Photograph,Romance Drama,photographer family class quiet connection,Bollywood,6.8
+Qarib Qarib Singlle,Romance Comedy,online dating travel companionship,Bollywood,7.1
+Tu Hai Mera Sunday,Comedy Drama,friends football city life relationships,Bollywood,7.7
+Three of Us,Drama Romance,memory loss childhood reunion nostalgia,Bollywood,7.5
+Sir,Romance Drama,class difference domestic worker love independence,Bollywood,7.7
